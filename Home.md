@@ -15,3 +15,8 @@ Welcome to the flutter_fresh_man wiki!
 2. Flutter參考資料
 
 [flutter dev](https://flutter.dev/?gclid=CjwKCAjw5remBhBiEiwAxL2M9yaM3pdCeVPNkbTSyT3R81dixq-GBsi7fBdRVRXnei-Kp-qofDJmNxoCLU0QAvD_BwE&gclsrc=aw.ds)
+
+3. Flutter中文資訊
+
+[Flutter CN](https://flutter.cn/docs)
+
