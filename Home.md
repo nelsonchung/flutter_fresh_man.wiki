@@ -2,7 +2,7 @@ Welcome to the flutter_fresh_man wiki!
 
 # The progress you can follow before you are ready to earn more money
 
-![The progress you can follow before you are ready to earn more money](https://github.com/nelsonchung/flutter_fresh_man/blob/main/images/the_stage_you_need_to_prepare.jpg)
+![The progress you can follow before you are ready to earn more money](https://github.com/nelsonchung/flutter_fresh_man/blob/main/images/the_stage_you_need_to_prepare_400.jpg)
 
 # How to install the flutter
 
