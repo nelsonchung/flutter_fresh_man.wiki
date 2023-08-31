@@ -22,4 +22,12 @@ Welcome to the flutter_fresh_man wiki!
 
 [Flutter CN](https://flutter.cn/docs)
 
+# Figma
+
+[Figma — 異軍突起的設計協作神器](https://medium.com/as-a-product-designer/figma-design-tool-1c6542ae8dc1)
+
+[三分鐘認識2022最熱門的UI/UX設計協作軟體Figma](https://glints.com/tw/blog/figma-introduction/)
+
+[Figma community](https://www.figma.com/community)
+
 
